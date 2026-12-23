@@ -1,3 +1,7 @@
+/* Tony Stock custom styles
+   Sections: utilities, navigation, cards, page background, article headings, sidebar headings. */
+
+/* 1. Shared utilities */
 .block {
     width: 200px;
     height: 200px;
@@ -21,7 +25,7 @@
     width: 50px;
 }
 
-/* 以下開始為自定義 */
+/* 2. Navigation and small UI details */
 .Yunxing-fa-bounce {
     animation-duration: 1.2s;
 }
@@ -83,9 +87,7 @@
     opacity: 0.8;
 }
 
-/* 圖卡 [Begin] */
-@import url('https://fonts.googleapis.com/css?family=Lato:200');
-
+/* 3. Stock card frame and motion */
 .animated-box {
     font-family: 'Lato';
     text-align: center;
@@ -153,8 +155,9 @@
 
 /* 圖卡 [End] */
 
-/* 背景 [Start] */
+/* 4. Page background */
 body {
+    background-color: #000;
     background-image: url('https://www.marketplace.org/wp-content/uploads/2021/10/stockmarket.jpg?fit=2800%2C1575');
     background-size: cover;
     -webkit-animation: slidein 10s;
@@ -195,7 +198,7 @@ body {
 
 }
 
-/* 背景[End] */
+/* 5. Article headline treatments */
 
 .login-box form a {
     font-family: sans-serif;
@@ -408,7 +411,7 @@ body {
     }
 }
 
-/* 炫光文字 */
+/* 6. Sidebar neon headings */
 .nenoBlue {
     text-align: center;
     font-size: 7em;
